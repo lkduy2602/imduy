@@ -1,5 +1,7 @@
 ---
 import { getRelativeLocaleUrl } from "astro:i18n";
+import LogoLight from "@/assets/logos/imduy-horizontal.svg";
+import LogoDark from "@/assets/logos/imduy-horizontal-on-dark.svg";
 import IconUnderline from "@/assets/icons/IconUnderline.svg";
 import IconMenuDeep from "@/assets/icons/IconMenuDeep.svg";
 import IconArchive from "@/assets/icons/IconArchive.svg";
@@ -50,9 +52,17 @@ const isActive = (path: string) => {
   >
     <a
       href={getRelativeLocaleUrl(locale, "")}
-      class="absolute py-1 text-xl leading-8 font-semibold whitespace-nowrap sm:static sm:my-auto sm:text-2xl sm:leading-none"
+      class="absolute -ms-1 flex items-center whitespace-nowrap sm:static sm:my-auto"
     >
-      {site.title}
+      <LogoLight
+        aria-hidden="true"
+        class="block h-10 w-auto sm:h-11 dark:hidden"
+      />
+      <LogoDark
+        aria-hidden="true"
+        class="hidden h-10 w-auto sm:h-11 dark:block"
+      />
+      <span class="sr-only">{site.title}</span>
     </a>
     <nav
       id="nav-menu"

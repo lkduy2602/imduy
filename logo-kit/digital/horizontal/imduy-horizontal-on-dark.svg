@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 678 256">
+  <title>ImDuy horizontal logo (on dark)</title>
+  <g transform="translate(-10 0)">
+    <path fill="#FF5A1F" d="M42.5 56.5H105.5V79.5H85.5V176.5H105.5V199.5H42.5V176.5H62.5V79.5H42.5Z"/>
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M126.5 56.5H142A71.5 71.5 0 0 1 142 199.5H126.5Z M126.5 79.5H142A48.5 48.5 0 0 1 142 176.5H126.5Z"/>
+  </g>
+  <g transform="translate(245.3 30.6) scale(0.84)" fill="#FFFFFF">
+    <path d="M8 56H32V176H8Z"/>
+    <path d="M52 176V134A38 38 0 0 1 116 106.29A38 38 0 0 1 180 134V176H156V134A14 14 0 0 0 128 134V176H104V134A14 14 0 0 0 76 134V176Z"/>
+    <path fill-rule="evenodd" d="M200 56H232A60 60 0 0 1 232 176H200Z M224 80H232A36 36 0 0 1 232 152H224Z"/>
+    <path d="M306 96H330V138A14 14 0 0 0 358 138V96H382V176H358V173.33A38 38 0 0 1 306 138Z"/>
+    <path d="M402 96H426V138A14 14 0 0 0 454 138V96H478V178A38 38 0 0 1 440 216H422V192H440A14 14 0 0 0 454 178V173.33A38 38 0 0 1 402 138Z"/>
+  </g>
+</svg>

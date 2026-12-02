@@ -1,0 +1,14 @@
+<svg fill="#0e1116" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 678 256"><title>ImDuy logo</title>
+  
+  <g transform="translate(-10 0)">
+    <path fill="#0e1116" d="M42 56H106V80H86V176H106V200H42V176H62V80H42Z"/>
+    <path fill="#0e1116" fill-rule="evenodd" d="M126 56H142A72 72 0 0 1 142 200H126Z M126 80H142A48 48 0 0 1 142 176H126Z"/>
+  </g>
+  <g transform="translate(245.3 30.6) scale(0.84)" fill="#0e1116">
+    <path d="M8 56H32V176H8Z"/>
+    <path d="M52 176V134A38 38 0 0 1 116 106.29A38 38 0 0 1 180 134V176H156V134A14 14 0 0 0 128 134V176H104V134A14 14 0 0 0 76 134V176Z"/>
+    <path fill-rule="evenodd" d="M200 56H232A60 60 0 0 1 232 176H200Z M224 80H232A36 36 0 0 1 232 152H224Z"/>
+    <path d="M306 96H330V138A14 14 0 0 0 358 138V96H382V176H358V173.33A38 38 0 0 1 306 138Z"/>
+    <path d="M402 96H426V138A14 14 0 0 0 454 138V96H478V178A38 38 0 0 1 440 216H422V192H440A14 14 0 0 0 454 178V173.33A38 38 0 0 1 402 138Z"/>
+  </g>
+</svg>

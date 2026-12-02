@@ -23,8 +23,9 @@ export const GET: APIRoute = async context => {
     ),
   ]);
 
-  const dPath =
-    "M35 38 C35 34.686 37.686 32 41 32 H61 C78.673 32 93 46.327 93 64 C93 81.673 78.673 96 61 96 H41 C37.686 96 35 93.314 35 90 Z M49 48 C49 46.895 49.895 46 51 46 H61 C70.941 46 79 54.059 79 64 C79 73.941 70.941 82 61 82 H51 C49.895 82 49 81.105 49 80 Z";
+  const iBeamPath = "M28 40H100V72H80V184H100V216H28V184H48V72H28Z";
+  const dBowlPath =
+    "M124 40H140A88 88 0 0 1 140 216H124Z M124 72H140A56 56 0 0 1 140 184H124Z";
 
   const svg = await satori(
     {
@@ -36,9 +37,9 @@ export const GET: APIRoute = async context => {
           height: "630px",
           display: "flex",
           flexDirection: "column",
-          backgroundColor: "#09090b",
+          backgroundColor: "#0E1116",
           backgroundImage:
-            "radial-gradient(circle at 88% 12%, rgba(56, 189, 248, 0.22) 0%, rgba(37, 99, 235, 0.10) 35%, transparent 65%), radial-gradient(circle at 10% 90%, rgba(37, 99, 235, 0.15) 0%, transparent 50%)",
+            "radial-gradient(circle at 88% 12%, rgba(255, 90, 31, 0.22) 0%, rgba(255, 90, 31, 0.08) 35%, transparent 65%), radial-gradient(circle at 10% 90%, rgba(255, 90, 31, 0.14) 0%, transparent 50%)",
           padding: "36px",
           fontFamily: "Be Vietnam Pro",
           color: "#ffffff",
@@ -54,7 +55,7 @@ export const GET: APIRoute = async context => {
                 display: "flex",
                 flexDirection: "column",
                 justifyContent: "space-between",
-                backgroundColor: "rgba(18, 18, 23, 0.8)",
+                backgroundColor: "rgba(20, 24, 31, 0.85)",
                 border: "1px solid rgba(255, 255, 255, 0.1)",
                 borderRadius: "24px",
                 padding: "46px 54px",
@@ -73,7 +74,7 @@ export const GET: APIRoute = async context => {
                       right: "20%",
                       height: "2px",
                       backgroundImage:
-                        "linear-gradient(90deg, transparent 0%, #38bdf8 50%, transparent 100%)",
+                        "linear-gradient(90deg, transparent 0%, #FF5A1F 50%, transparent 100%)",
                     },
                   },
                 },
@@ -107,22 +108,29 @@ export const GET: APIRoute = async context => {
                                   alignItems: "center",
                                   justifyContent: "center",
                                   borderRadius: "14px",
-                                  backgroundColor: "#141419",
-                                  border: "1px solid rgba(56, 189, 248, 0.35)",
+                                  backgroundColor: "#0E1116",
+                                  border: "1px solid rgba(255, 90, 31, 0.35)",
                                 },
                                 children: [
                                   {
                                     type: "svg",
                                     props: {
-                                      viewBox: "0 0 128 128",
-                                      width: "36",
-                                      height: "36",
+                                      viewBox: "0 0 256 256",
+                                      width: "40",
+                                      height: "40",
                                       children: [
                                         {
                                           type: "path",
                                           props: {
-                                            d: dPath,
-                                            fill: "#38bdf8",
+                                            d: iBeamPath,
+                                            fill: "#FF5A1F",
+                                          },
+                                        },
+                                        {
+                                          type: "path",
+                                          props: {
+                                            d: dBowlPath,
+                                            fill: "#FFFFFF",
                                             fillRule: "evenodd",
                                           },
                                         },
@@ -149,12 +157,12 @@ export const GET: APIRoute = async context => {
                                 style: {
                                   display: "flex",
                                   alignItems: "center",
-                                  backgroundColor: "rgba(56, 189, 248, 0.08)",
-                                  border: "1px solid rgba(56, 189, 248, 0.25)",
+                                  backgroundColor: "rgba(255, 90, 31, 0.10)",
+                                  border: "1px solid rgba(255, 90, 31, 0.30)",
                                   borderRadius: "20px",
                                   padding: "4px 14px",
                                   fontSize: "15px",
-                                  color: "#38bdf8",
+                                  color: "#FF5A1F",
                                 },
                                 children: new URL(config.site.url).hostname,
                               },
@@ -182,7 +190,7 @@ export const GET: APIRoute = async context => {
                                   width: "8px",
                                   height: "8px",
                                   borderRadius: "50%",
-                                  backgroundColor: "#38bdf8",
+                                  backgroundColor: "#FF5A1F",
                                 },
                               },
                             },
@@ -232,7 +240,7 @@ export const GET: APIRoute = async context => {
                                   fontWeight: 600,
                                   letterSpacing: "0.08em",
                                   textTransform: "uppercase",
-                                  color: "#38bdf8",
+                                  color: "#FF5A1F",
                                 },
                                 children: config.site.author,
                               },
@@ -283,7 +291,7 @@ export const GET: APIRoute = async context => {
                           style: {
                             fontSize: "22px",
                             lineHeight: "1.5",
-                            color: "#94a3b8",
+                            color: "#a1a1aa",
                             maxWidth: "920px",
                             fontWeight: 400,
                           },
@@ -331,7 +339,7 @@ export const GET: APIRoute = async context => {
                                 borderRadius: "6px",
                                 padding: "6px 14px",
                                 fontSize: "14px",
-                                color: "#cbd5e1",
+                                color: "#d4d4d8",
                               },
                               children: tag,
                             },
@@ -347,7 +355,7 @@ export const GET: APIRoute = async context => {
                             gap: "6px",
                             fontSize: "16px",
                             fontWeight: 600,
-                            color: "#38bdf8",
+                            color: "#FF5A1F",
                           },
                           children: [
                             {

@@ -31,3 +31,6 @@ public/pagefind
 
 # docker compose
 compose.override.yaml
+
+# agent skills (pinned via skills-lock.json)
+.agents/

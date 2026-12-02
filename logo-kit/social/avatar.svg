@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>ImDuy social avatar</title>
+  <rect width="256" height="256" fill="#0E1116"/>
+  <g transform="translate(9.2 9.2) scale(0.928)">
+    <path fill="#FF5A1F" d="M42.5 56.5H105.5V79.5H85.5V176.5H105.5V199.5H42.5V176.5H62.5V79.5H42.5Z"/>
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M126.5 56.5H142A71.5 71.5 0 0 1 142 199.5H126.5Z M126.5 79.5H142A48.5 48.5 0 0 1 142 176.5H126.5Z"/>
+  </g>
+</svg>

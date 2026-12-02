@@ -1,0 +1,57 @@
+{
+  "brand": "ImDuy",
+  "tagline": "Blog cá nhân của Lê Khánh Duy",
+  "brief": "Blog cá nhân tại imduy.id.vn chia sẻ bài viết về công nghệ, lập trình và cuộc sống. Thương hiệu cần một dấu ấn tối giản, kỹ thuật, tò mò, năng động và đáng tin — tránh lối mòn </>, {} hay >_.",
+  "adjectives": [
+    "tối giản",
+    "kỹ thuật",
+    "tò mò",
+    "năng động",
+    "đáng tin"
+  ],
+  "criteria": "Đọc rõ ngay ở favicon 16 px, giữ nguyên ý tưởng khi in một màu, cân đối trên header blog và nổi bật khỏi đa số blog công nghệ màu xanh dương.",
+  "mockups": [
+    "website",
+    "favicon-tab",
+    "social",
+    "readme",
+    "sticker",
+    "app-icon"
+  ],
+  "nav": [
+    "Bài viết",
+    "Lưu trữ",
+    "Giới thiệu"
+  ],
+  "brand_color": "#FF5A1F",
+  "tile_color": "#0E1116",
+  "greyscale": false,
+  "final": true,
+  "designer": "Lê Khánh Duy · ImDuy Identity",
+  "concepts": [
+    {
+      "name": "Con trỏ (Caret ID)",
+      "symbol": "../source/imduy-symbol.svg",
+      "lockup": "../source/imduy-horizontal.svg",
+      "stacked": "../source/imduy-stacked.svg",
+      "symbol_on_tile": "../source/imduy-symbol-on-dark.svg",
+      "stacked_on_tile": "../source/imduy-stacked-on-dark.svg",
+      "symbol_on_dark": "../source/imduy-symbol-on-dark.svg",
+      "lockup_on_dark": "../source/imduy-horizontal-on-dark.svg",
+      "stacked_on_dark": "../source/imduy-stacked-on-dark.svg",
+      "avatar": "../social/avatar.svg",
+      "idea": "Thân chữ D là con trỏ soạn thảo hình chữ I (I-beam): vừa ghép thành ID (I'm Duy), vừa gợi khoảnh khắc đang viết.",
+      "rationale": [
+        "Con trỏ I-beam Signal Orange #FF5A1F gợi ngữ cảnh lập trình & viết lách mà không lặp lại sáo mòn </>, {} hay >_.",
+        "Hình khối kỷ hà với khoảng hở 20 đơn vị (và bản cắt nhỏ 24 đơn vị) giữ nét tách rõ từ favicon 16 px tới header và ảnh OG.",
+        "Bảng màu Ink #0E1116 + Signal Orange #FF5A1F tách biệt khỏi các blog dev màu xanh, vẫn phân tách độ sáng rõ ở thang xám."
+      ]
+    }
+  ],
+  "recommendation": "Bộ nhận diện hoàn chỉnh đã chuyển toàn bộ sang path filled outlines (không dùng stroke hay live text), kèm bản nền tối thu mảnh 0.5 đơn vị chống lóa sáng và bản cắt riêng cho 16–24 px.",
+  "next_steps": [
+    "Kiểm tra trùng lặp nhãn hiệu trước khi công bố hoặc đăng ký chính thức.",
+    "Tích hợp favicon, web-icons, header lockup và OG image mới vào mã nguồn blog Astro.",
+    "Cân nhắc cập nhật màu nhấn giao diện blog sang Signal Orange #FF5A1F."
+  ]
+}

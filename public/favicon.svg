@@ -1,10 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <!-- Deep Onyx Black background -->
-  <rect width="128" height="128" rx="32" fill="#09090b"/>
-  
-  <!-- Subtle clean hairline border -->
-  <rect x="1" y="1" width="126" height="126" rx="31" stroke="#27272a" stroke-width="2"/>
-
-  <!-- Solid Electric Blue Monogram D (Matching default-og.jpg, zero gradient shift) -->
-  <path fill="#38bdf8" fill-rule="evenodd" d="M35 38 C35 34.686 37.686 32 41 32 H61 C78.673 32 93 46.327 93 64 C93 81.673 78.673 96 61 96 H41 C37.686 96 35 93.314 35 90 Z M49 48 C49 46.895 49.895 46 51 46 H61 C70.941 46 79 54.059 79 64 C79 73.941 70.941 82 61 82 H51 C49.895 82 49 81.105 49 80 Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>ImDuy favicon</title>
+  <rect width="256" height="256" rx="56" fill="#0E1116"/>
+  <g transform="translate(25.6 25.6) scale(0.8)">
+    <path fill="#FF5A1F" d="M28 40H100V72H80V184H100V216H28V184H48V72H28Z"/>
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M124 40H140A88 88 0 0 1 140 216H124Z M124 72H140A56 56 0 0 1 140 184H124Z"/>
+  </g>
 </svg>
